@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An interactive CSS animation catalog, showcase, and playground for modern, premium micro-interactions, cards, loaders, text effects, and custom designs.">
+  <title>Helix Motion // Premium CSS Animations Showcase & Playground</title>
+  <!-- Google Fonts Outfit & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Ambient Animated Background -->
+  <div class="ambient-bg">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+  <div class="grid-overlay"></div>
+
+  <!-- Header Sticky Navigation -->
+  <header>
+    <div class="nav-container">
+      <div class="logo" id="logo-trigger">
+        <span>✦</span> Helix Motion
+      </div>
+      <nav>
+        <ul>
+          <li><button class="nav-btn active" data-tab="tab-buttons">Buttons</button></li>
+          <li><button class="nav-btn" data-tab="tab-cards">Cards</button></li>
+          <li><button class="nav-btn" data-tab="tab-loaders">Loaders</button></li>
+          <li><button class="nav-btn" data-tab="tab-text">Text</button></li>
+          <li><button class="nav-btn" data-tab="tab-playground">Playground</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main>
+    
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-tag">
+        <span>✨</span> Dynamic CSS Styling System
+      </div>
+      <h1 id="hero-title">Elevate Web Interfaces with Fluid Motion</h1>
+      <p id="hero-desc">Explore curated micro-interactions, 3D transformations, and state transitions, or craft your own in our real-time interactive playground.</p>
+    </section>
+
+    <!-- SECTION 1: BUTTONS -->
+    <section id="tab-buttons" class="category-section active">
+      <div class="animation-grid">
+        
+        <!-- Magnetic Button Card -->
+        <div class="showcase-card">
+          <div class="showcase-card-header">
+            <h3 class="showcase-card-title">Magnetic Shift</h3>
+            <p class="showcase-card-desc">Subtle magnet-like pull matching mouse trajectory.</p>
+          </div>
+          <div class="showcase-preview-area">
+            <button class="btn-magnetic JS-magnetic">Pull Me</button>
+          </div>
+          <div class="showcase-card-footer">
+            <span class="code-badge" data-code-id="btn-magnetic">View Code</span>
+            <button class="action-btn" title="Interact to feel effect">⚡</button>
+          </div>
+        </div>
+
+        <!-- Border Draw Card -->
+        <div class="showcase-card">
+          <div class="showcase-card-header">
+            <h3 class="showcase-card-title">Border Draw</h3>
+            <p class="showcase-card-desc">Linear border tracing from corners on hover.</p>
+          </div>
+          <div class="showcase-preview-area">
+            <button class="btn-border-draw">Draw Frame</button>
+          </div>
+          <div class="showcase-card-footer">
+            <span class="code-badge" data-code-id="btn-border-draw">View Code</span>
+            <button class="action-btn" title="Hover to trace border">⚡</button>
+          </div>
+        </div>
+
+        <!-- Glow Ripple Card -->
+        <div class="showcase-card">
+          <div class="showcase-card-header">
+            <h3 class="showcase-card-title">Neon Ripple</h3>
+            <p class="showcase-card-desc">Expandable internal glow overlay with box shadow.</p>
+          </div>
+          <div class="showcase-preview-area">
+            <button class="btn-glow-ripple">Glow Wave</button>
+          </div>
+          <div class="showcase-card-footer">
+            <span class="code-badge" data-code-id="btn-glow-ripple">View Code</span>
+            <button class="action-btn" title="Hover for glowing ripple">⚡</button>
+          </div>
+        </div>
+
+        <!-- Arrow Reveal Card -->
+        <div class="showcase-card">
+          <div class="showcase-card-header">
+            <h3 class="showcase-card-title">Slide Reveal</h3>
+            <p class="showcase-card-desc">Smooth container expansion revealing layout icon.</p>
+          </div>
+          <div class="showcase-preview-area">
+            <button class="btn-arrow-reveal">
+              <span>Next Step</span>
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+          <div class="showcase-card-footer">
+            <span class="code-badge" data-code-id="btn-arrow-reveal">View Code</span>
+            <button class="action-btn" title="Hover to slide arrow">⚡</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 2: CARDS -->
+    <section id="tab-cards" class="category-section">
+      <div class="animation-grid">
+        
+        <!-- 3D Perspective Card -->
+        <div class="showcase-card">
+          <div class="showcase-card-header">
+            <h3 class="showcase-card-title">3D Tilt Canvas</h3>
+            <p class="showcase-card-desc">Card tilting in space based on cursor coordinates.</p>
+          </div>
+          <div class="showcase-preview-area card-perspective">
+            <div class="card-3d JS-tilt">
+              <span class="card-3d-sub">DIMENSIONAL</span>
+              <h4 class="card-3d-title">3D TILT</h4>
+              <span class="card-3d-sub">Hover and Move Mouse</span>
+            </div>
+          </div>
+          <div class="showcase-card-footer">
+            <span class="code-badge" data-code-id="card-3d">View Code</span>
+            <button class="action-btn" title="Move cursor on card">⚡</button>
+          </div>
+        </div>
+
+        <!-- Glow Reveal Card -->
+        <div class="showcase-card">
+          <div class="showcase-card-header">
+            <h3 class="showcase-card-title">Glow Tracker</h3>
+            <p class="showcase-card-desc">Concentric radial glow matching hover coordinates.</p>
+          </div>
+          <div class="showcase-preview-area">
+            <div class="card-glow-reveal JS-glow-tracker">
+              <h4 style="font-weight:700; color:#fff;">Neon Grid</h4>
+              <p style="font-size:0.75rem; color:var(--text-secondary); margin-top:0.5rem;">Track cursor illumination</p>
+            </div>
+          </div>
+          <div class="showcase-card-footer">
+            <span class="code-badge" data-code-id="card-glow-reveal">View Code</span>
+            <button class="action-btn" title="Hover over card">⚡</button>
+          </div>
+        </div>
+
+        <!-- Flip Card -->
+        <div class="showcase-card">
+          <div class="showcase-card-header">
+            <h3 class="showcase-card-title">3D Rotation Flip</h3>
+            <p class="showcase-card-desc">180° rotation on Y-axis with backface-visibility hidden.</p>
+          </div>
+          <div class="showcase-preview-area">
+            <div class="card-flip-container">
+              <div class="card-flip-inner">
+                <div class="card-front">
+                  <h4 style="font-weight: 700; font-size: 1rem;">Front Side</h4>
+                  <p style="font-size:0.7rem; color:var(--text-muted); margin-top:0.25rem;">Hover to flip</p>
+                </div>
+                <div class="card-back">
+                  <h4 style="font-weight: 700; font-size: 1rem;">Back Side</h4>
+                  <p style="font-size:0.7rem; color:var(--text-secondary); margin-top:0.25rem;">Cyan Glow State</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="showcase-card-footer">
+            <span class="code-badge" data-code-id="card-flip">View Code</span>
+            <button class="action-btn" title="Hover to flip">⚡</button>
+          </div>
+        </div>
+
+        <!-- Depth Card -->
+        <div class="showcase-card">
+          <div class="showcase-card-header">
+            <h3 class="showcase-card-title">Parallax Depth</h3>
+            <p class="showcase-card-desc">Layers slide out at different velocities on hover.</p>
+          </div>
+          <div class="showcase-preview-area">
+            <div class="card-depth">
+              <div class="card-depth-image">🌌</div>
+              <div class="card-depth-content">
+                <h5 style="font-weight:700;">Deep Space</h5>
+                <p style="font-size:0.7rem; color:var(--text-secondary);">Translate Y parallax overlay</p>
+              </div>
+            </div>
+          </div>
+          <div class="showcase-card-footer">
+            <span class="code-badge" data-code-id="card-depth">View Code</span>
+            <button class="action-btn" title="Hover to expand overlay">⚡</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 3: LOADERS -->
+    <section id="tab-loaders" class="category-section">
+      <div class="animation-grid">
+        
+        <!-- Skeleton Wave Loader -->
+        <div class="showcase-card">
+          <div class="showcase-card-header">
+            <h3 class="showcase-card-title">Skeleton Wave</h3>
+            <p class="showcase-card-desc">Smooth linear shimmer replicating data loading.</p>
+          </div>
+          <div class="showcase-preview-area">
+            <div class="skeleton-box"></div>
+          </div>
+          <div class="showcase-card-footer">
+            <span class="code-badge" data-code-id="loader-skeleton">View Code</span>
+            <button class="action-btn" title="Infinite Loop">⚡</button>
+          </div>
+        </div>
+
+        <!-- Liquid Sphere Loader -->
+        <div class="showcase-card">
+          <div class="showcase-card-header">
+            <h3 class="showcase-card-title">Liquid Orb</h3>
+            <p class="showcase-card-desc">Continuous blob morphing using custom border-radius.</p>
+          </div>
+          <div class="showcase-preview-area">
+            <div class="liquid-orb"></div>
+          </div>
+          <div class="showcase-card-footer">
+            <span class="code-badge" data-code-id="loader-liquid">View Code</span>
+            <button class="action-btn" title="Infinite Loop">⚡</button>
+          </div>
+        </div>
+
+        <!-- Morphing Grid Loader -->
+        <div class="showcase-card">
+          <div class="showcase-card-header">
+            <h3 class="showcase-card-title">Morphing Grid</h3>
+            <p class="showcase-card-desc">Staggered element scaling inside grid coordinates.</p>
+          </div>
+          <div class="showcase-preview-area">
+            <div class="morph-grid">
+              <div class="grid-dot"></div>
+              <div class="grid-dot"></div>
+              <div class="grid-dot"></div>
+              <div class="grid-dot"></div>
+              <div class="grid-dot"></div>
+              <div class="grid-dot"></div>
+              <div class="grid-dot"></div>
+              <div class="grid-dot"></div>
+              <div class="grid-dot"></div>
+            </div>
+          </div>
+          <div class="showcase-card-footer">
+            <span class="code-badge" data-code-id="loader-grid">View Code</span>
+            <button class="action-btn" title="Infinite Loop">⚡</button>
+          </div>
+        </div>
+
+        <!-- Double Orbit Spinner -->
+        <div class="showcase-card">
+          <div class="showcase-card-header">
+            <h3 class="showcase-card-title">Double Orbit</h3>
+            <p class="showcase-card-desc">Concentric borders rotating at opposing velocities.</p>
+          </div>
+          <div class="showcase-preview-area">
+            <div class="spinner-container">
+              <div class="orbit-outer"></div>
+              <div class="orbit-inner"></div>
+            </div>
+          </div>
+          <div class="showcase-card-footer">
+            <span class="code-badge" data-code-id="loader-orbit">View Code</span>
+            <button class="action-btn" title="Infinite Loop">⚡</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 4: TEXT ANIMATIONS -->
+    <section id="tab-text" class="category-section">
+      <div class="animation-grid">
+        
+        <!-- Typewriter Card -->
+        <div class="showcase-card">
+          <div class="showcase-card-header">
+            <h3 class="showcase-card-title">Terminal Typewriter</h3>
+            <p class="showcase-card-desc">Keyframes modulating element width step-by-step.</p>
+          </div>
+          <div class="showcase-preview-area">
+            <div class="text-typewriter">System initialized...</div>
+          </div>
+          <div class="showcase-card-footer">
+            <span class="code-badge" data-code-id="text-typewriter">View Code</span>
+            <button class="action-btn" title="Infinite Loop">⚡</button>
+          </div>
+        </div>
+
+        <!-- Gradient Wave Card -->
+        <div class="showcase-card">
+          <div class="showcase-card-header">
+            <h3 class="showcase-card-title">Gradient Shimmer</h3>
+            <p class="showcase-card-desc">Horizontal background position shift clipped to text.</p>
+          </div>
+          <div class="showcase-preview-area">
+            <div class="text-gradient-wave">AURORA SPECTRA</div>
+          </div>
+          <div class="showcase-card-footer">
+            <span class="code-badge" data-code-id="text-gradient-wave">View Code</span>
+            <button class="action-btn" title="Infinite Loop">⚡</button>
+          </div>
+        </div>
+
+        <!-- Cyberpunk Glitch Card -->
+        <div class="showcase-card">
+          <div class="showcase-card-header">
+            <h3 class="showcase-card-title">Cyberpunk Glitch</h3>
+            <p class="showcase-card-desc">Pseudoclasses shifting text offsets using clip ranges.</p>
+          </div>
+          <div class="showcase-preview-area">
+            <div class="text-glitch" data-text="GLITCH_SYS">GLITCH_SYS</div>
+          </div>
+          <div class="showcase-card-footer">
+            <span class="code-badge" data-code-id="text-glitch">View Code</span>
+            <button class="action-btn" title="Infinite Loop">⚡</button>
+          </div>
+        </div>
+
+        <!-- Mask Reveal Card -->
+        <div class="showcase-card">
+          <div class="showcase-card-header">
+            <h3 class="showcase-card-title">Overflow Reveal</h3>
+            <p class="showcase-card-desc">Sliding text container within hidden overflow mask.</p>
+          </div>
+          <div class="showcase-preview-area">
+            <div class="text-reveal-mask">
+              <span>UNFOLDING MOTION</span>
+            </div>
+          </div>
+          <div class="showcase-card-footer">
+            <span class="code-badge" data-code-id="text-reveal-mask">View Code</span>
+            <button class="action-btn" title="Infinite Loop">⚡</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 5: PLAYGROUND -->
+    <section id="tab-playground" class="category-section">
+      <div class="playground-container">
+        
+        <!-- Live Preview Panel (Left) -->
+        <div class="panel preview-panel">
+          <div class="preview-grid-bg"></div>
+          <div class="playground-box-wrapper">
+            <div class="playground-box" id="pg-box">Preview Box</div>
+          </div>
+        </div>
+
+        <!-- Configuration Controls Panel (Right) -->
+        <div class="panel controls-panel">
+          <div>
+            <h2 class="panel-title">
+              <svg viewBox="0 0 24 24"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+              Animation Lab
+            </h2>
+            <p class="panel-subtitle">Configure, test, and extract customized keyframes dynamically.</p>
+          </div>
+
+          <!-- Select Animation Template -->
+          <div class="control-group">
+            <label class="control-label">Animation Preset</label>
+            <div class="preset-grid">
+              <button class="preset-btn active" data-preset="pulse">Pulse</button>
+              <button class="preset-btn" data-preset="spin">Spin</button>
+              <button class="preset-btn" data-preset="float">Float</button>
+              <button class="preset-btn" data-preset="shake">Shake</button>
+              <button class="preset-btn" data-preset="flip">Flip</button>
+              <button class="preset-btn" data-preset="glow">Glow</button>
+            </div>
+          </div>
+
+          <!-- Duration Slider -->
+          <div class="control-group">
+            <div class="control-label">
+              <span>Duration</span>
+              <span class="control-val" id="val-duration">1.2s</span>
+            </div>
+            <input type="range" id="ctrl-duration" min="0.1" max="5.0" step="0.1" value="1.2">
+          </div>
+
+          <!-- Delay Slider -->
+          <div class="control-group">
+            <div class="control-label">
+              <span>Delay</span>
+              <span class="control-val" id="val-delay">0.0s</span>
+            </div>
+            <input type="range" id="ctrl-delay" min="0.0" max="3.0" step="0.1" value="0.0">
+          </div>
+
+          <!-- Custom Scale Target Slider (For Pulse/Flip etc.) -->
+          <div class="control-group" id="group-scale">
+            <div class="control-label">
+              <span>Target Scale</span>
+              <span class="control-val" id="val-scale">1.2x</span>
+            </div>
+            <input type="range" id="ctrl-scale" min="0.5" max="2.0" step="0.05" value="1.2">
+          </div>
+
+          <!-- Custom Rotation Target Slider -->
+          <div class="control-group" id="group-rotate" style="display:none;">
+            <div class="control-label">
+              <span>Rotate Angle</span>
+              <span class="control-val" id="val-rotate">360°</span>
+            </div>
+            <input type="range" id="ctrl-rotate" min="-720" max="720" step="10" value="360">
+          </div>
+
+          <!-- Custom Travel Distance Target Slider -->
+          <div class="control-group" id="group-translate" style="display:none;">
+            <div class="control-label">
+              <span>Travel Distance</span>
+              <span class="control-val" id="val-translate">-20px</span>
+            </div>
+            <input type="range" id="ctrl-translate" min="-100" max="100" step="5" value="-20">
+          </div>
+
+          <!-- Timing Function Select -->
+          <div class="control-group">
+            <label class="control-label">Timing Curve (Easing)</label>
+            <div class="select-wrapper">
+              <select id="ctrl-timing">
+                <option value="cubic-bezier(0.4, 0, 0.2, 1)" selected>Ease-in-out (Standard)</option>
+                <option value="linear">Linear (Constant speed)</option>
+                <option value="cubic-bezier(0.4, 0, 1, 1)">Ease-in (Accelerating)</option>
+                <option value="cubic-bezier(0, 0, 0.2, 1)">Ease-out (Decelerating)</option>
+                <option value="cubic-bezier(0.34, 1.56, 0.64, 1)">Elastic Bounce</option>
+                <option value="cubic-bezier(0.16, 1, 0.3, 1)">Expo (Swift Decel)</option>
+                <option value="cubic-bezier(0.85, 0, 0.15, 1)">Dramatic In-Out</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Code output box -->
+          <div class="code-container">
+            <div class="code-header">
+              <span class="code-title">CSS CODE</span>
+              <button class="btn-copy" id="btn-copy-code">
+                <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2" fill="none"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg>
+                Copy CSS
+              </button>
+            </div>
+            <pre><code id="code-output">.playground-box {
+  animation: pg-pulse 1.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}</code></pre>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Modal overlay for viewing details -->
+  <div class="modal-overlay" id="code-modal">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h3 class="modal-title" id="modal-title-text">Code Viewer</h3>
+        <button class="btn-close-modal" id="modal-close-trigger">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-tabs">
+          <button class="modal-tab-btn active" data-modal-tab="html">HTML</button>
+          <button class="modal-tab-btn" data-modal-tab="css">CSS</button>
+        </div>
+        <div class="code-container" style="margin-top:0;">
+          <div class="code-header">
+            <span class="code-title" id="modal-code-title">HTML CODE</span>
+            <button class="btn-copy" id="btn-copy-modal-code">
+              <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2" fill="none"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg>
+              Copy Code
+            </button>
+          </div>
+          <pre><code id="modal-code-block"></code></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Success Toast Indicator -->
+  <div class="copy-success-toast" id="toast-notify">
+    <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="3" fill="none" style="color:var(--accent-emerald)"><path d="M20 6L9 17l-5-5"/></svg>
+    Code Copied successfully!
+  </div>
+
+  <!-- JavaScript Behavior Controller -->
+  <script src="app.js"></script>
+</body>
+</html>
